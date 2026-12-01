@@ -1,0 +1,67 @@
+
+.niha-navbar {
+  width: 100%;
+  min-height: 75px;
+  background: #171717;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 5%;
+  gap: 35px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.niha-logo {
+  color: #ed111b;
+  font-size: 38px;
+  font-weight: 500;
+  cursor: pointer;
+  margin: 0;
+  letter-spacing: -2px;
+}
+
+.niha-search {
+  flex: 1;
+  max-width: 450px;
+}
+
+.niha-search .ant-input-affix-wrapper {
+  height: 42px;
+  border-radius: 6px;
+  background: white;
+}
+
+.niha-nav-links {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.niha-nav-links span {
+  color: white;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.niha-nav-links span:hover {
+  color: #ed111b;
+}
+
+@media (max-width: 768px) {
+  .niha-navbar {
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  .niha-search {
+    order: 3;
+    flex-basis: 100%;
+    max-width: 100%;
+  }
+
+  .niha-nav-links {
+    gap: 15px;
+  }
+}
